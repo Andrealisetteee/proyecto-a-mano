@@ -93,7 +93,6 @@ label {
 
 
 
-
 /* inicio */
 
 .Encabezado {
@@ -117,6 +116,16 @@ label {
         background-color: bisque;
     }
 
+    /* boton */
+    .Encabezado-btn {
+        display: none;
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.8rem;
+        cursor: pointer;
+    }
+
     /* Menu */
 
     .Encabezado-menu {
@@ -137,6 +146,36 @@ label {
         }
     }
 }
+
+/* responsive */
+@media (max-width: 768px) {
+
+    .Encabezado {
+        padding: 1rem 1.5rem;
+    }
+
+    .Encabezado-btn {
+        display: block;
+    }
+
+    .Encabezado-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        z-index: 10;
+    }
+
+    .Encabezado-ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 1.5rem;
+        gap: 1.25rem;
+    }
+
+}
+
 
 /* Sección: principal */
 
@@ -164,6 +203,11 @@ label {
         align-items: flex-start;
         justify-content: center;
         gap: 1.5rem;
+
+        .Boton {
+            background-color: azure;
+            padding: .5rem
+        }
     }
 
     .Principal-derecha {
@@ -184,14 +228,38 @@ label {
             height: auto;
             display: block;
         }
-
-        .Boton {
-            background-color: azure;
-            padding: .5rem
-        }
     }
 
 }
+
+/* responsive */
+@media (max-width: 768px) {
+
+    .Principal {
+        flex-direction: column;
+        min-height: auto;
+        padding: 2rem 1.5rem;
+        gap: 2.5rem;
+
+        .Principal-izquierda {
+            width: 100%;
+            min-height: auto;
+
+            align-items: center;
+            text-align: center;
+        }
+
+        .Principal-derecha {
+            width: 100%;
+            min-height: 60vh;
+
+            .Principal-img {
+                min-height: 60vh;
+            }
+        }
+    }
+}
+
 
 /* Sección: Sobre mí */
 
@@ -204,6 +272,7 @@ label {
 
     display: flex;
     justify-content: center;
+    align-items: center;
 
     .SobreMi-cuadro {
         width: 100%;
@@ -239,6 +308,7 @@ label {
             .SobreMi-img {
                 width: 100%;
                 min-height: 50vh;
+                height: auto;
                 display: block;
             }
         }
@@ -247,6 +317,40 @@ label {
 
 }
 
+/* responsive */
+@media (max-width: 768px) {
+    .SobreMi {
+        min-height: auto;
+        padding: 2rem 1rem;
+
+        .SobreMi-cuadro {
+            flex-direction: column;
+            padding: 2rem;
+            gap: 2.5rem;
+
+
+            .SobreMi-izquierda {
+                width: 100%;
+                min-height: 30vh;
+
+                align-items: center;
+                text-align: center;
+            }
+
+            .SobreMi-derecha {
+                width: 100%;
+                min-height: 60vh;
+
+                .SobreMi-img {
+                    min-height: 35vh;
+                }
+            }
+        }
+    }
+
+}
+
+
 /* Sección: Galería */
 
 .Galeria {
@@ -254,6 +358,7 @@ label {
     max-width: 2000px;
     min-height: 150vh;
     margin: 0 auto;
+
     padding: 3rem;
     background-color: rgb(193, 238, 243);
 
@@ -280,16 +385,54 @@ label {
     .Galeria-grid {
         width: 100%;
         max-width: 1400px;
-        min-height: 125vh;
+        min-height: 160vh;
         background-color: blue;
+        margin: 0 auto;
 
-
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
         align-items: center;
-        gap: 4rem 3rem;
+        gap: 4rem;
 
+
+        .GaleriaColumna {
+            width: 100%;
+            background-color: rgb(76, 107, 135);
+            display: flex;
+            flex-flow: row nowrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 3rem;
+
+            .Galeria-cuadro {
+                width: 50%;
+            }
+
+            .Galeria-img {
+                width: 100%;
+                height: auto;
+                display: block;
+                background-color: beige;
+            }
+
+            .Galeria-cuadro--vertical {
+                background-color: rgb(68, 68, 115);
+                min-height: 75vh;
+            }
+
+            .Galeria-cuadro--horizontal {
+                background-color: blueviolet;
+                min-height: 60vh;
+            }
+
+        }
+
+        .GaleriaColumna--reverse {
+            flex-direction: row-reverse;
+        }
     }
+
 
     .Boton-div {
         display: flex;
@@ -306,8 +449,52 @@ label {
 
 }
 
-/* Pie de página */
+/* responsive */
+@media (max-width: 768px) {
+    .Galeria {
+        min-height: auto;
+        padding: 2rem 1rem;
 
+        .Galeria-menu {
+            width: 100%;
+            border-radius: 1rem;
+            padding: 0.75rem;
+
+            .Galeria-ul {
+                flex-wrap: wrap;
+                gap: 0.75rem 1rem;
+                padding: 0;
+                margin: 0;
+                list-style: none;
+            }
+        }
+
+        .Galeria-grid {
+            gap: 3rem;
+            margin-top: 2rem;
+
+            .GaleriaColumna {
+                flex-direction: column;
+                gap: 2.5rem;
+
+                .Galeria-cuadro {
+                    width: 100%;
+                }
+
+                .Galeria-cuadro--vertical {
+                    min-height: 75vh;
+                }
+
+                .Galeria-cuadro--horizontal {
+                    min-height: 40vh;
+                }
+            }
+        }
+    }
+}
+
+
+/* Pie de página */
 
 .PiePagina {
     width: 100%;
@@ -370,9 +557,47 @@ label {
     }
 }
 
+/* responsive */
+@media (max-width: 768px) {
+    .PiePagina {
+        min-height: auto;
+        padding: 2rem 1rem;
+
+        .PiePagina-cuadros {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 2.5rem;
+
+            .PiePagina-izquierda {
+                width: 100%;
+                min-height: auto;
+                padding: 1rem 0;
+
+                align-items: center;
+                text-align: center;
+
+                input,
+                textarea {
+                    width: 100%;
+                }
+            }
+
+            .PiePagina-derecha {
+                width: 100%;
+                min-height: auto;
+                padding: 2rem 1.5rem;
+                border-radius: 1.5rem;
+
+                align-items: center;
+                text-align: center;
+            }
+        }
+
+    }
+}
 
 
-
+/* ----------------------------------------------------------------------- */
 
 
 /* Sobre mí */
@@ -626,6 +851,7 @@ label {
 
 
 
+/* ----------------------------------------------------------------------- */
 
 
 /* Cotizador - parte 1 */
@@ -737,6 +963,7 @@ label {
 
 
 
+/* ----------------------------------------------------------------------- */
 
 
 /* Cotizador - parte 2 */
@@ -846,6 +1073,7 @@ label {
 
 
 
+/* ----------------------------------------------------------------------- */
 
 
 
@@ -1070,6 +1298,7 @@ label {
 }
 
 
+/* ----------------------------------------------------------------------- */
 
 /* Contacto */
 
@@ -1222,6 +1451,9 @@ label {
 }
 
 
+/* ----------------------------------------------------------------------- */
+
+
 /* Galerias */
 .Galerias-Inicio {
 
@@ -1328,6 +1560,8 @@ label {
 }
 
 
+/* ----------------------------------------------------------------------- */
+
 
 /* Galeria */
 
@@ -1376,7 +1610,6 @@ label {
         }
     }
 }
-
 
 /* filas */
 
@@ -1456,7 +1689,7 @@ label {
 
 /* navegación */
 
-.Galeria-navegacion{
+.Galeria-navegacion {
     width: 100%;
     min-height: 5rem;
     display: flex;
@@ -1466,5 +1699,4 @@ label {
     background-color: blue;
 
     gap: 3rem;
-
 }

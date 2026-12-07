@@ -1,7 +1,246 @@
 :root {
     scroll-behavior: smooth;
     font-size: 100%;
+    --color-fondo: #fbf5e4;
+    --color-tarjeta: #ECE9E0;
+    --color-acento-azul: #BCC8D6;
+    --color-texto: #1E1E1C;
+    --color-texto-suave: #6B6963;
+    --color-borde: #D6D2C7;
+
+    --fuente-titulo: 'Cormorant Garamond', Georgia, serif;
 }
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-cuerpo);
+    margin: 0;
+    margin: 0;
+}
+
+.Linea {
+    border: none;
+    border-bottom: 1px solid var(--color-borde);
+    margin: 4rem 0;
+}
+
+/* -----menus------ */
+
+.Filtro-menu{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 2rem 1rem;
+}
+
+.Filtro-ul {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0.70rem 2.5rem;
+    border: 0.06rem solid var(--color-texto);
+    border-radius: 60rem;
+    background-color: transparent;
+}
+
+.Filtro-li {
+  margin: 0;
+}
+
+.Filtro-link{
+    display: inline-block;
+    white-space: nowrap;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.15em;
+    color: var(--color-texto);
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .Filtro-ul {
+        flex-direction: column;
+        gap: 1.25rem;
+        padding: 0;
+        border: none;
+        border-radius: 0;
+    }
+}
+
+
+/* tipografia------------------------ */
+
+.Texto-principal {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(0.75rem, 3vw, 0.75rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: 0.10rem;
+    color: var(--color-texto-suave);
+    margin: 0;
+}
+
+.Principal-titulo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2rem, 5vw, 4rem);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: var(--color-texto);
+    margin: 0;
+    padding: 0.50rem 0rem 1rem;
+}
+
+.Principal-titulo em,
+.Principal-titulo i {
+    font-style: italic;
+    color: rgb(136, 202, 235);
+    display: inline-block;
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 0.15rem;
+}
+
+.Subtitulo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--color-texto);
+    margin: 0;
+}
+
+.Subtitulo em {
+    font-style: italic;
+    color: rgb(136, 202, 235);
+    display: inline-block;
+    border-bottom: 2px solid currentColor;
+    padding-bottom: 0.15rem;
+}
+
+.Texto-complementario {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--color-texto-suave);
+    margin: 0;
+}
+
+.Texto-complementario--blanco {
+    color: #ffffff;
+}
+
+.Galeria-titulo {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    ;
+    font-size: 1.6rem;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--color-texto);
+    margin: 0.20rem 0rem;
+}
+
+.Parrafo {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 400;
+    line-height: 1.65;
+    color: var(--color-texto);
+    max-width: 56ch;
+    margin: 0;
+}
+
+.Texto-pequeno {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.70rem;
+    font-weight: 400;
+    line-height: 1.65;
+    color: var(--color-texto-suave);
+    max-width: 50ch;
+    margin: 0;
+
+    letter-spacing: 0.08em;
+
+}
+
+.Texto-informativo {
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.50rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-texto-suave);
+
+}
+
+.Boton-div {
+    display: flex;
+    justify-content: center;
+}
+
+.Boton {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--color-texto);
+    border: 0.06rem solid var(--color-texto);
+    border-radius: 60rem;
+    padding: 0.70rem 2rem;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.50rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    text-decoration: none;
+    margin-top: 2.75rem;
+
+
+}
+
+.arroba {
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.50rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-texto-suave);
+}
+
+.PiePagina-nombre {
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.50rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-texto-suave);
+
+}
+.PiePagina-redes{
+   display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.50rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-texto-suave); 
+}
+
+.Pagina-menu{
+    display: block;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 0.50rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-texto-suave); 
+    margin: 1rem 0rem;
+}
+
 
 * {
     margin: 0;
@@ -84,72 +323,72 @@ label {
 }
 
 
-.Boton {
-    background-color: azure;
-    padding: .5rem
-}
-
-
-
-/* ----------------------------------------- */
-/* inicio */
+/* -----------MENU PRINCIPAL-------------- */
 
 .Encabezado {
     width: 100%;
-    background-color: blueviolet;
     padding: 1.5rem 3rem;
 
     display: flex;
     justify-content: space-between;
     align-items: center;
+}
 
+/* logotipo  */
 
-    /* logotipo  */
-    .Texto-principal {
-        background-color: blue;
+.Encabezado-img {
+    display: block;
+    max-width: 100%;
+}
+
+/* boton */
+.Encabezado-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* Menu */
+
+.Encabezado-menu {
+    display: flex;
+
+    .Encabezado-ul {
+        display: flex;
+        align-items: center;
+        gap: 2.5rem;
+        list-style: none;
+        margin: 0;
+        padding: 0.70rem 2rem;
+        border: 0.06rem solid rgb(136, 202, 235);
+        border-radius: 60rem;
+        background-color: transparent;
     }
 
-    .Encabezado-img {
-        display: block;
-        max-width: 100%;
-        background-color: bisque;
+    .Encabezado-li {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        font-size: 0.60rem;
+        color: var(--color-texto-suave);
+        margin: 0;
+        letter-spacing: 0.15em;
     }
 
-    /* boton */
-    .Encabezado-btn {
-        display: none;
-        background: none;
-        border: none;
-        color: white;
-        font-size: 1.8rem;
-        cursor: pointer;
-    }
-
-    /* Menu */
-
-    .Encabezado-menu {
-
-        .Encabezado-ul {
-            background-color: beige;
-            list-style: none;
-
-            display: flex;
-            align-items: center;
-            gap: 1.25rem;
-            padding: .625rem;
-            margin: 0;
-        }
-
-        .Encabezado-link {
-            text-decoration: none;
-        }
+    .Encabezado-link {
+        display: inline-block;
+        white-space: nowrap;
+        color: var(--color-texto);
+        text-decoration: none;
     }
 }
+
 
 /* responsive */
 @media (max-width: 768px) {
 
     .Encabezado {
+        position: relative;
         padding: 1rem 1.5rem;
     }
 
@@ -163,6 +402,8 @@ label {
         top: 100%;
         left: 0;
         width: 100%;
+        background-color: var(--color-fondo);
+        border-bottom: 0.06rem solid var(--color-texto);
         z-index: 10;
     }
 
@@ -171,49 +412,46 @@ label {
         align-items: center;
         padding: 1.5rem;
         gap: 1.25rem;
+        border: none;
+        border-radius: 0;
     }
 
 }
 
 
+/* ----------------------------------------- */
+/* Inicio */
 /* Sección: principal */
 
 .Principal {
     width: 100%;
-    max-width: 2000px;
-    min-height: 100vh;
+    max-width: 125rem;
+    min-height: 80vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: rgb(255, 255, 255);
 
     display: flex;
     flex-flow: row nowrap;
     justify-content: space-between;
     align-items: center;
-    gap: 3rem;
+    gap: 1rem;
 
     .Principal-izquierda {
         width: 65%;
         min-height: 60vh;
-        background-color: blue;
 
         display: flex;
         flex-direction: column;
         align-items: flex-start;
         justify-content: center;
-        gap: 1.5rem;
+        gap: 0.50rem;
 
-        .Boton {
-            background-color: azure;
-            padding: .5rem
-        }
     }
 
     .Principal-derecha {
         width: 35%;
         min-height: 60vh;
 
-        background-color: rgb(86, 69, 101);
 
         display: flex;
         justify-content: center;
@@ -221,11 +459,12 @@ label {
 
 
         .Principal-img {
-            background-color: rgb(122, 215, 215);
             width: 100%;
             min-height: 50vh;
             height: auto;
             display: block;
+            border-radius: 2rem;
+
         }
     }
 
@@ -267,7 +506,6 @@ label {
     min-height: 80vh;
 
     padding: 3rem;
-    background-color: rgb(255, 255, 255);
 
     display: flex;
     justify-content: center;
@@ -279,7 +517,7 @@ label {
 
         padding: 4rem;
         border-radius: 1.5rem;
-        background-color: antiquewhite;
+        background-color: rgb(201, 233, 249);
 
         display: flex;
         justify-content: space-between;
@@ -289,7 +527,6 @@ label {
         .SobreMi-izquierda {
             width: 50%;
             min-height: 50vh;
-            background-color: blue;
 
             display: flex;
             flex-direction: column;
@@ -302,8 +539,6 @@ label {
             width: 50%;
             min-height: 50vh;
 
-            background-color: aqua;
-
             .SobreMi-img {
                 width: 100%;
                 min-height: 50vh;
@@ -313,6 +548,10 @@ label {
         }
 
     }
+
+    border-bottom: 1px solid #DFDDD6;
+    padding-bottom: 4rem;
+    margin-bottom: 4rem;
 
 }
 
@@ -354,38 +593,16 @@ label {
 
 .Galeria {
     width: 100%;
-    max-width: 2000px;
+    max-width: 125rem;
     min-height: 150vh;
     margin: 0 auto;
 
-    padding: 3rem;
-    background-color: rgb(193, 238, 243);
-
-
-    .Galeria-menu {
-        width: 60%;
-        background-color: rgb(255, 255, 255);
-        margin: 10px auto;
-        border-radius: 1.5rem;
-        padding: .3125rem;
-
-
-        .Galeria-ul {
-            width: 100%;
-
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 1.25rem;
-        }
-
-    }
+    padding: 0.25rem 2rem;
 
     .Galeria-grid {
         width: 100%;
-        max-width: 1400px;
+        max-width: 125rem;
         min-height: 160vh;
-        background-color: blue;
         margin: 0 auto;
 
         display: flex;
@@ -397,7 +614,6 @@ label {
 
         .GaleriaColumna {
             width: 100%;
-            background-color: rgb(76, 107, 135);
             display: flex;
             flex-flow: row nowrap;
             justify-content: flex-start;
@@ -412,16 +628,13 @@ label {
                 width: 100%;
                 height: auto;
                 display: block;
-                background-color: beige;
             }
 
             .Galeria-cuadro--vertical {
-                background-color: rgb(68, 68, 115);
                 min-height: 75vh;
             }
 
             .Galeria-cuadro--horizontal {
-                background-color: blueviolet;
                 min-height: 60vh;
             }
 
@@ -432,20 +645,9 @@ label {
         }
     }
 
-
-    .Boton-div {
-        display: flex;
-        flex-flow: row nowrap;
-        align-items: center;
-        justify-content: center;
-        gap: 1.5rem;
-        margin-top: 3rem;
-
-        .Boton {
-            width: 15.625rem;
-        }
-    }
-
+    border-bottom: 1px solid #DFDDD6;
+    padding-bottom: 4rem;
+    margin-bottom: 4rem;
 }
 
 /* responsive */
@@ -459,13 +661,15 @@ label {
             border-radius: 1rem;
             padding: 0.75rem;
 
-            .Galeria-ul {
-                flex-wrap: wrap;
+            .Menu-ul {
+                border: none;
+                flex-flow: column;
                 gap: 0.75rem 1rem;
                 padding: 0;
                 margin: 0;
                 list-style: none;
             }
+
         }
 
         .Galeria-grid {
@@ -494,14 +698,13 @@ label {
 
 
 /* Pie de página */
-
 .PiePagina {
     width: 100%;
-    max-width: 2000px;
+    max-width: 125rem;
     min-height: 30vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: rgb(216, 184, 184);
+
 
 
     .PiePagina-cuadros {
@@ -514,7 +717,6 @@ label {
         .PiePagina-izquierda {
             width: 65%;
             min-height: 60vh;
-            background-color: blue;
 
             display: flex;
             flex-direction: column;
@@ -522,31 +724,31 @@ label {
             align-items: flex-start;
             gap: 1.25rem;
             padding: 1.25rem;
-
-            .Boton {
-                background-color: azure;
-                padding: .5rem
-            }
         }
 
         .PiePagina-derecha {
             width: 35%;
             min-height: 60vh;
 
-            background-color: rgb(86, 69, 101);
+            background-color: rgb(201, 233, 249);
 
             display: flex;
             flex-flow: column;
             justify-content: flex-start;
             align-items: flex-start;
-            gap: 1.25rem;
-            padding: 1.25rem;
+            gap: 0.25rem;
+            padding: 3rem;
+            border-radius: 2.50rem;
+
         }
     }
 
     .PiePagina-final {
-        width: 100%;
+        border-top: 1px solid #DFDDD6;
+        padding-top: 4rem;
+        margin-top: 4rem;
 
+        width: 100%;
         display: flex;
         flex-flow: row nowrap;
         justify-content: space-between;
@@ -605,15 +807,13 @@ label {
     min-height: 100vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: brown;
 
 
     .SobreMiTrabajo-titular {
         width: 25rem;
         height: 3rem;
-        background-color: aqua;
+        margin: 3rem 0;
 
-        margin: 3rem 0 3rem;
     }
 
     .SobreMitrabajo-contenido {
@@ -624,22 +824,25 @@ label {
         align-items: center;
         gap: 3rem;
 
+
+        border-top: 1px solid #DFDDD6;
+        padding-top: 1rem;
+        margin-top: 1rem;
+
         .SobreMiTrabajo-izquierda {
             width: 65%;
             min-height: 60vh;
-            background-color: bisque;
 
             display: flex;
             flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
+            justify-content: flex-start;
+            align-items: start;
+            text-align: start;
         }
 
         .SobreMiTrabajo-foto {
             width: 35%;
             min-height: 60vh;
-            background-color: azure;
 
             display: flex;
             flex-direction: column;
@@ -649,7 +852,8 @@ label {
             .SobreMiTrabajo-img {
                 display: block;
                 max-width: 100%;
-                background-color: rgb(208, 181, 149);
+                border-radius: 2rem;
+
 
             }
 
@@ -702,14 +906,16 @@ label {
     min-height: 100vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: rgb(234, 163, 163);
 
     position: relative;
 
     .ImagenFrase-img {
+        display: block;
         width: 100%;
+        height: auto;
+        object-fit: cover;
+        object-position: center;
         min-height: 100vh;
-        background-color: azure;
         position: relative;
     }
 
@@ -754,20 +960,22 @@ label {
     min-height: 80vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: blanchedalmond;
 
     .Trayectoria-cuadro {
         width: 100%;
         max-width: 87.5rem;
         margin: 0 auto;
         padding: 3rem;
-        background-color: aqua;
 
         display: flex;
         flex-flow: row nowrap;
         justify-content: space-between;
         align-items: center;
         gap: 4rem;
+
+        background-color: rgb(244, 236, 214);
+        border-radius: 2rem;
+
 
         .Trayectoria-lista {
             width: 52%;
@@ -807,13 +1015,15 @@ label {
 
         .Trayectoria-foto {
             width: 48%;
-            background-color: blueviolet;
         }
 
         .Trayectoria-img {
             width: 100%;
             min-height: 65vh;
             display: block;
+
+            object-fit: cover;
+            object-position: center;
         }
     }
 
@@ -874,7 +1084,6 @@ label {
     min-height: 80vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: rgb(229, 154, 42);
 
 
     display: flex;
@@ -887,10 +1096,9 @@ label {
 
     .ArchivoVisual-cuadro {
         width: 100%;
-        max-width: 87.5rem;
+        max-width: 125rem;
         margin: 0 auto;
         min-height: 15vh;
-        background-color: blue;
 
         display: flex;
         justify-content: space-between;
@@ -917,9 +1125,8 @@ label {
 
             .ArchivoVisual-img {
                 width: 100%;
-                background-color: beige;
-                height: 20vh;
-
+                height: 40vh;
+                object-fit: cover;
                 display: block;
             }
         }
@@ -968,7 +1175,6 @@ label {
 
         padding: 2rem;
 
-        background-color: rgb(195, 178, 137);
 
         .PiePagina-redes {
             display: flex;
@@ -977,12 +1183,8 @@ label {
             align-items: center;
             gap: 1.5rem 3rem;
 
-            background-color: lightblue;
         }
 
-        .PiePagina-andrea {
-            background-color: blanchedalmond;
-        }
     }
 }
 
@@ -1211,7 +1413,6 @@ label {
     .VideoLlamada-cabecera {
         min-height: auto;
         padding: 2rem;
-
     }
 }
 
@@ -1811,7 +2012,7 @@ label {
 
 .Fragmento {
     width: 100%;
-    max-width: 87.5rem;
+    max-width: 125rem;
     margin: 0 auto;
     padding: 3rem;
     background-color: blue;
@@ -1925,23 +2126,18 @@ label {
 
 .PiePagina--contacto {
     width: 100%;
-    max-width: 1400px;
+    max-width: 125rem;
     min-height: 30vh;
-    background-color: rgb(122, 122, 167);
 
     .PiePagina-cuadro {
         width: 100%;
         min-height: 10rem;
-        background-color: brown;
 
         display: flex;
         flex-flow: row nowrap;
         justify-content: space-between;
         align-items: center;
 
-        .PiePagina-fotografa {
-            background-color: beige;
-        }
 
         .Pagina-menu {
             display: flex;
@@ -1995,7 +2191,6 @@ label {
     min-height: 25vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: rgb(149, 159, 215);
 
     display: flex;
     flex-direction: column;
@@ -2012,37 +2207,19 @@ label {
 
 .Galerias {
     width: 100%;
-    max-width: 2000px;
+    max-width: 125rem;
     min-height: 150vh;
     margin: 0 auto;
     padding: 3rem;
-    background-color: rgb(193, 238, 243);
+    background-color: rgb(244, 236, 214);
 
     display: flex;
     flex-direction: column;
     gap: 3rem;
 
 
-    .Galerias-menu {
-        width: 100%;
-        background-color: rgb(255, 255, 255);
-        margin: 10px auto;
-        border-radius: 1.5rem;
-        padding: .3125rem;
-
-        .Galerias-ul {
-            width: 100%;
-
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 1.25rem;
-        }
-    }
-
     .Galerias-mosaico {
         width: 100%;
-        background-color: blueviolet;
 
         display: flex;
         flex-flow: row nowrap;
@@ -2075,7 +2252,6 @@ label {
             display: block;
             width: 100%;
             object-fit: cover;
-            background-color: aqua;
         }
 
         &.Galerias-cuadro--vertical .Galerias-img {
@@ -2118,15 +2294,6 @@ label {
         padding: 3rem;
         gap: 2rem;
 
-        .Galerias-menu {
-            border-radius: 1rem;
-
-            .Galerias-ul {
-                flex-wrap: wrap;
-                justify-content: center;
-                gap: 0.75rem 1.25rem;
-            }
-        }
 
         .Galerias-mosaico {
             min-height: auto;
@@ -2194,7 +2361,7 @@ label {
 
 .Galeria-principal {
     width: 100%;
-    max-width: 2000px;
+    max-width: 125rem;
     min-height: 100vh;
     margin: 0 auto;
     padding: 3rem;
@@ -2313,9 +2480,9 @@ label {
         width: 100%;
         gap: 1.5rem;
 
-         &.Galeria-fila--reverse{
+        &.Galeria-fila--reverse {
             flex-direction: column;
-         }
+        }
 
         &.Galeria-fila--doble .Galeria-item,
 
@@ -2363,7 +2530,7 @@ label {
             height: 35rem;
             background-color: aqua;
 
-            .Galeria-img{
+            .Galeria-img {
                 width: 100%;
                 height: 100%;
                 object-fit: cover;
@@ -2374,7 +2541,8 @@ label {
         &.Galeria-item--horizontal {
             height: 16rem;
             background-color: aqua;
-             .Galeria-img{
+
+            .Galeria-img {
                 width: 100%;
                 height: 100%;
                 object-fit: cover;
@@ -2385,7 +2553,8 @@ label {
         &.Galeria-item--cuadrada {
             height: 25rem;
             background-color: aqua;
-             .Galeria-img{
+
+            .Galeria-img {
                 width: 100%;
                 height: 100%;
                 object-fit: cover;
@@ -2396,7 +2565,8 @@ label {
         &.Galeria-item--panoramica {
             height: 14rem;
             background-color: aqua;
-             .Galeria-img{
+
+            .Galeria-img {
                 width: 100%;
                 height: 100%;
                 object-fit: cover;
@@ -2421,7 +2591,7 @@ label {
 }
 
 @media (max-width: 768px) {
-    .Galeria-navegacion{
+    .Galeria-navegacion {
         min-height: auto;
         padding: 3rem 1rem;
         flex-flow: row nowrap;

@@ -423,20 +423,17 @@ body {
 @keyframes revelarFoto {
     0% {
         opacity: 0;
-        clip-path: inset(12% 0 0 0);
-        transform: scale(1.06);
+        transform: translateY(30px) scale(1.04);
     }
 
     55% {
         opacity: 0.85;
-        clip-path: inset(3% 0 0 0);
-        transform: scale(1.02);
+        transform: translateY(8px) scale(1.01);
     }
 
     100% {
         opacity: 1;
-        clip-path: inset(0 0 0 0);
-        transform: scale(1);
+        transform: translateY(0) scale(1);
     }
 }
 
@@ -713,8 +710,6 @@ body {
     }
 }
 
-
-
 /* ------------------------------------------------------------ */
 /* Inicio */
 /* Sección: principal */
@@ -741,43 +736,36 @@ body {
         align-items: flex-start;
         justify-content: center;
         gap: 0.50rem;
-
     }
 
     .Principal-derecha {
         width: 35%;
         min-height: 60vh;
-
-
         display: flex;
         justify-content: center;
         align-items: center;
+        overflow: hidden;
+        border-radius: 2rem;
 
+        /* Animación en el contenedor (igual que en Galerías) */
+        will-change: transform;
+        animation: subirDesdeAbajo both;
+        animation-timeline: view();
+        animation-range: entry -10% entry 65%;
 
         .Principal-img {
             display: block;
-
             object-fit: cover;
             width: 100%;
             min-height: 50vh;
             height: auto;
             border-radius: 2rem;
-
-            /* Optimiza la animación de scroll en la GPU para evitar tirones en móvil (igual que en Galerías) */
-            will-change: transform;
-            animation: subirDesdeAbajo both;
-            animation-timeline: view();
-            animation-range: entry -10% entry 65%;
-
         }
     }
-
 }
 
 /* responsive */
-
 @media (max-width: 768px) {
-
     .Principal {
         flex-direction: column;
         min-height: auto;
@@ -787,7 +775,6 @@ body {
         .Principal-izquierda {
             width: 100%;
             min-height: auto;
-
             align-items: center;
             text-align: center;
         }
@@ -818,7 +805,6 @@ body {
 
             .Principal-img {
                 min-height: 45vh;
-
             }
         }
     }
@@ -830,8 +816,10 @@ body {
 .SobreMi {
     width: 100%;
     min-height: 80vh;
-
     padding: 3rem;
+    border-bottom: 1px solid var(--color-borde-suave);
+    padding-bottom: 4rem;
+    margin-bottom: 4rem;
 
     display: flex;
     justify-content: center;
@@ -840,7 +828,6 @@ body {
     .SobreMi-cuadro {
         width: 100%;
         max-width: 1400px;
-
         padding: 4rem;
         border-radius: 1.5rem;
         background-color: var(--color-azul-claro);
@@ -869,6 +856,13 @@ body {
         .SobreMi-derecha {
             width: 50%;
             min-height: 40vh;
+            overflow: hidden;
+
+            /* Animación en el contenedor (sin clip-path para que no bugee en móvil) */
+            will-change: transform;
+            animation: revelarFoto linear both;
+            animation-timeline: view();
+            animation-range: entry 10% cover 45%;
 
             .SobreMi-img {
                 width: 100%;
@@ -876,20 +870,9 @@ body {
                 height: auto;
                 display: block;
                 object-fit: cover;
-
-                will-change: transform;
-                animation: revelarFoto linear both;
-                animation-timeline: view();
-                animation-range: entry 10% cover 45%;
             }
         }
-
     }
-
-    border-bottom: 1px solid var(--color-borde-suave);
-    padding-bottom: 4rem;
-    margin-bottom: 4rem;
-
 }
 
 /* responsive */
@@ -902,11 +885,9 @@ body {
             flex-direction: column;
             padding: 2rem;
 
-
             .SobreMi-izquierda {
                 width: 100%;
                 min-height: 30vh;
-
                 align-items: center;
                 text-align: center;
             }
@@ -921,7 +902,6 @@ body {
             }
         }
     }
-
 }
 
 @media (max-width: 480px) {
@@ -932,7 +912,6 @@ body {
             flex-direction: column;
             padding: 2rem 2rem;
             min-height: 30vh;
-
 
             .SobreMi-izquierda {
                 width: 100%;
@@ -960,8 +939,10 @@ body {
     max-width: 125rem;
     min-height: 150vh;
     margin: 0 auto;
-
     padding: 0.25rem 2rem;
+    border-bottom: 1px solid var(--color-borde-suave);
+    padding-bottom: 4rem;
+    margin-bottom: 4rem;
 
     .Galeria-grid {
         width: 100%;
@@ -975,7 +956,6 @@ body {
         align-items: center;
         gap: 4rem;
 
-
         .GaleriaColumna {
             width: 100%;
             display: flex;
@@ -986,6 +966,13 @@ body {
 
             .Galeria-cuadro {
                 width: 50%;
+                overflow: hidden;
+
+                /* Animación en el contenedor (igual que en Galerías) */
+                will-change: transform;
+                animation: subirDesdeAbajo both;
+                animation-timeline: view();
+                animation-range: entry -10% entry 65%;
             }
 
             .Galeria-img {
@@ -993,11 +980,6 @@ body {
                 height: auto;
                 display: block;
                 object-fit: cover;
-
-                will-change: transform;
-                animation: subirDesdeAbajo both;
-                animation-timeline: view();
-                animation-range: entry -10% entry 65%;
             }
 
             .Galeria-cuadro--vertical {
@@ -1007,41 +989,19 @@ body {
             .Galeria-cuadro--horizontal {
                 min-height: 60vh;
             }
-
         }
 
         .GaleriaColumna--reverse {
             flex-direction: row-reverse;
         }
     }
-
-    border-bottom: 1px solid var(--color-borde-suave);
-    padding-bottom: 4rem;
-    margin-bottom: 4rem;
 }
 
 /* responsive */
-
 @media (max-width: 768px) {
     .Galeria {
         min-height: auto;
         padding: 1.5rem 1.5rem;
-        /* 
-        .Galeria-menu {
-            width: 100%;
-            border-radius: 1rem;
-            padding: 0.75rem;
-
-            .Menu-ul {
-                border: none;
-                flex-flow: column;
-                gap: 0.75rem 1rem;
-                padding: 0;
-                margin: 0;
-                list-style: none;
-            }
-
-        } */
 
         .Galeria-grid {
             display: flex;
@@ -1111,8 +1071,6 @@ body {
     margin: 0 auto;
     padding: 3rem;
 
-
-
     .PiePagina-cuadros {
         display: flex;
         flex-flow: row nowrap;
@@ -1134,7 +1092,6 @@ body {
         .PiePagina-derecha {
             width: 35%;
             min-height: 60vh;
-
             background-color: var(--color-azul-claro);
 
             display: flex;
@@ -1144,7 +1101,6 @@ body {
             gap: 0.25rem;
             padding: 3rem;
             border-radius: 2.50rem;
-
         }
     }
 
@@ -1177,8 +1133,6 @@ body {
                 width: 100%;
                 min-height: auto;
                 padding: 1rem 0;
-
-
             }
 
             .PiePagina-derecha {
@@ -1186,12 +1140,10 @@ body {
                 min-height: auto;
                 padding: 2rem 1.5rem;
                 border-radius: 1.5rem;
-
                 align-items: center;
                 text-align: center;
             }
         }
-
     }
 }
 
@@ -1208,10 +1160,8 @@ body {
                 width: 100%;
                 min-height: auto;
                 padding: 1rem 0;
-
                 align-items: center;
                 text-align: center;
-
             }
 
             .PiePagina-derecha {
@@ -1219,12 +1169,10 @@ body {
                 min-height: auto;
                 padding: 2rem 1.5rem;
                 border-radius: 1.5rem;
-
                 align-items: center;
                 text-align: center;
             }
         }
-
     }
 }
 

@@ -763,9 +763,9 @@ body {
             height: auto;
             border-radius: 2rem;
 
-            animation: entrarYSalir linear both;
+            animation: subirDesdeAbajo both;
             animation-timeline: view();
-            animation-range: cover 0% cover 100%;
+            animation-range: entry -10% entry 65%;
 
         }
     }
@@ -989,7 +989,6 @@ body {
                 height: auto;
                 display: block;
 
-                will-change: transform;
                 animation: subirDesdeAbajo both;
                 animation-timeline: view();
                 animation-range: entry -10% entry 65%;

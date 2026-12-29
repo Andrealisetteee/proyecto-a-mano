@@ -4,8 +4,8 @@ Sitio web personal y portafolio de fotografía de **Andrea Lisette**, concebido 
 
 ## Demo
 
-- **Sitio en vivo:** [https://tu-usuario.github.io/tu-repositorio/](https://tu-usuario.github.io/tu-repositorio/)
-- **Repositorio:** [https://github.com/tu-usuario/tu-repositorio](https://github.com/tu-usuario/tu-repositorio)
+- **Sitio en vivo:** [https://andrealisetteee.github.io/proyecto-a-mano/](https://andrealisetteee.github.io/proyecto-a-mano/)
+- **Repositorio:** [https://andrealisetteee.github.io/proyecto-a-mano/](https://andrealisetteee.github.io/proyecto-a-mano/)
 
 ## Secciones del sitio
 

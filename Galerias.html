@@ -1,10 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrea Lisette · Fotografía Documental</title>
+    <title>Galerías — Andrea Lisette · Fotografía Documental</title>
+    <link rel="icon" href="recursos/iconos/favicon.png" type="image/png">
+
+    <!-- SEO básico (lo que muestra Google) -->
+    <meta name="description"
+        content="Explora las galerías de Andrea Lisette: una curaduría de bodas íntimas, graduaciones, eventos y retratos espontáneos capturados bajo luz natural.">
+
+    <!-- Open Graph (vista previa en WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:title" content="Galerías — Andrea Lisette · Fotografía Documental">
+    <meta property="og:description"
+        content="Colección de momentos y miradas espontáneas: bodas íntimas, crónicas documentales y retratos honestos bajo luz natural.">
+    <meta property="og:image" content="recursos/imagenes/boda-lesly.webp">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Galerías — Andrea Lisette · Fotografía Documental">
+    <meta name="twitter:description"
+        content="Colección de momentos y miradas espontáneas: bodas íntimas, crónicas documentales y retratos honestos bajo luz natural.">
+    <meta name="twitter:image" content="recursos/imagenes/boda-lesly.webp">
+    
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -12,25 +33,25 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
 
 </head>
 
 <body>
 
 
- <!-- Encabezado  -->
+
+    <!-- Encabezado  -->
 
     <header class="Encabezado">
-
         <!-- logo -->
 
-        <h1 class="Texto-principal"> Andrea Lisette · Fotografía Documental
-            <img src="#" alt="" class="Encabezado-img">
-        </h1>
+        <h1 class="Texto-principal"> <em>Andrea Lisette</em> · Fotografía Documental </h1>
 
 
         <!-- boton para js -->
         <button class="Encabezado-btn" aria-label="Menú">☰</button>
+        <button class="Encabezado-btn-2" aria-label="Menú">cerrar</button>
 
 
         <!-- Sección encabezado -->
@@ -73,174 +94,156 @@
     <main>
 
         <!-- Sección 1: Galerias Inicio -->
-
         <section class="Galerias-inicio">
             <h2 class="Principal-titulo">colección de <em>momentos</em> y miradas <em>espontáneas</em></h2>
             <p class="Parrafo">Una curaduría de bodas íntimas, crónicas documentales y retratos honestos capturados bajo
                 luz natural y narrativa poética.</p>
         </section>
 
-
-        <!-- Sección: Galerias -->
-
+        <!-- Sección 2: Galerias -->
         <section class="Galerias">
 
             <nav class="Filtro-menu">
-
                 <ul class="Filtro-ul">
-
-                    <li class="Filtro-li">
-                        <a href="#" class="Filtro-link">todas</a>
+                    <li class="Filtro-li isActive">
+                        <button type="button" class="Filtro-link isActive">todas</button>
                     </li>
-
                     <li class="Filtro-li">
-                        <a href="#" class="Filtro-link">bodas</a>
+                        <button type="button" class="Filtro-link">bodas</button>
                     </li>
-
                     <li class="Filtro-li">
-                        <a href="#" class="Filtro-link">graduaciones</a>
+                        <button type="button" class="Filtro-link">graduaciones</button>
                     </li>
-
                     <li class="Filtro-li">
-                        <a href="#" class="Filtro-link">cumpleaños</a>
+                        <button type="button" class="Filtro-link">eventos</button>
                     </li>
-
                     <li class="Filtro-li">
-                        <a href="#" class="Filtro-link">retratos</a>
+                        <button type="button" class="Filtro-link">retratos</button>
                     </li>
-
                     <li class="Filtro-li">
-                        <a href="#" class="Filtro-link">otros</a>
+                        <button type="button" class="Filtro-link">otros</button>
                     </li>
                 </ul>
             </nav>
 
-            <!-- Galerias: dos columnas -->
-
+            <!-- Mosaico dinámico -->
             <div class="Galerias-mosaico">
 
-                <!-- izquierda -->
+                <!-- 1: vertical -->
+                <article class="Galerias-tarjeta Galerias-tarjeta--bodas Galerias-cuadro--vertical">
+                    <a href="galeria.html" class="Galerias-enlace" title="Ver galería de Sofía y Omar">
+                        <img src="recursos/imagenes/pedida-omar.webp" alt="Pedida de mano" class="Galerias-img"
+                            loading="lazy">
+                        <div class="Galerias-pie">
+                            <h3 class="Texto-complementario">sofía & omar</h3>
+                            <span class="Texto-informativo">bodas</span>
+                        </div>
+                    </a>
+                </article>
 
-                <div class="Galerias-columna">
+                <!-- 2: horizontal -->
+                <article class="Galerias-tarjeta Galerias-tarjeta--graduaciones Galerias-cuadro--horizontal">
+                    <a href="galeria-graduacion.html" class="Galerias-enlace"
+                        title="Ver galería de graduación Universidad USAC">
+                        <img src="recursos/imagenes/usac-belen.webp" alt="Facultad de arquitectura" class="Galerias-img"
+                            loading="lazy">
+                        <div class="Galerias-pie">
+                            <h3 class="Texto-complementario">universidad usac</h3>
+                            <span class="Texto-informativo">graduaciones</span>
+                        </div>
+                    </a>
+                </article>
 
-                    <!-- 1 -->
-                    <article class="Galerias-tarjeta Galerias-cuadro--vertical">
-                        <a href="galeria.html" class="Galerias-enlace">
-                            <img src="#" alt="Boda de Sofía y Mateo" class="Galerias-img">
-                            <div class="Galerias-pie">
-                                <h2 class="Texto-complementario">sofía & mateo</h2>
-                                <span class="Texto-informativo">bodas</span>
-                            </div>
-                        </a>
-                    </article>
+                <!-- 3: cuadrada -->
+                <article class="Galerias-tarjeta Galerias-tarjeta--eventos Galerias-cuadro--cuadrada">
+                    <a href="galeria-evento.html" class="Galerias-enlace" title="Ver galería de evento Fabi">
+                        <img src="recursos/imagenes/retrato-fabi.webp" alt="Retrato de Fabi" class="Galerias-img"
+                            loading="lazy">
+                        <div class="Galerias-pie">
+                            <h3 class="Texto-complementario">Fabi</h3>
+                            <span class="Texto-informativo">eventos</span>
+                        </div>
+                    </a>
+                </article>
 
-                    <!-- 3: cuadrada -->
-                    <article class="Galerias-tarjeta Galerias-cuadro--cuadrada">
-                        <a href="#" class="Galerias-enlace">
-                            <img src="#" alt="Retrato de Elena" class="Galerias-img">
-                            <div class="Galerias-pie">
-                                <h2 class="Texto-complementario">elena</h2>
-                                <span class="Texto-informativo">retratos</span>
-                            </div>
-                        </a>
-                    </article>
+                <!-- 4: horizontal -->
+                <article class="Galerias-tarjeta Galerias-tarjeta--otros Galerias-cuadro--horizontal">
+                    <a href="galeria-marca.html" class="Galerias-enlace" title="Ver galería de marca Trepico">
+                        <img src="recursos/imagenes/restaurante-trepico.webp" alt="Fotografía pastel"
+                            class="Galerias-img" loading="lazy">
+                        <div class="Galerias-pie">
+                            <h3 class="Texto-complementario">Trepico</h3>
+                            <span class="Texto-informativo">otros</span>
+                        </div>
+                    </a>
+                </article>
 
-                    <!-- 5: vertical -->
-                    <article class="Galerias-tarjeta Galerias-cuadro--vertical">
-                        <a href="#" class="Galerias-enlace">
-                            <img src="#" alt="Cumpleaños" class="Galerias-img">
-                            <div class="Galerias-pie">
-                                <h2 class="Texto-complementario">familia díaz</h2>
-                                <span class="Texto-informativo">cumpleaños</span>
-                            </div>
-                        </a>
-                    </article>
+                <!-- 5: vertical -->
+                <article class="Galerias-tarjeta Galerias-tarjeta--retratos Galerias-cuadro--vertical">
+                    <a href="galeria-retrato.html" class="Galerias-enlace" title="Ver galería Save the date">
+                        <img src="recursos/imagenes/save-majo.webp" alt="Fotografía pareja" class="Galerias-img"
+                            loading="lazy">
+                        <div class="Galerias-pie">
+                            <h3 class="Texto-complementario">Save the date</h3>
+                            <span class="Texto-informativo">retratos</span>
+                        </div>
+                    </a>
+                </article>
 
-                </div>
+                <!-- 6: vertical -->
+                <article class="Galerias-tarjeta Galerias-tarjeta--bodas Galerias-cuadro--vertical">
+                    <a href="galeria.html" class="Galerias-enlace" title="Ver galería de boda civil">
+                        <img src="recursos/imagenes/civil-andrea.webp" alt="Fotografía pareja paisaje"
+                            class="Galerias-img" loading="lazy">
+                        <div class="Galerias-pie">
+                            <h3 class="Texto-complementario">boda civil</h3>
+                            <span class="Texto-informativo">bodas</span>
+                        </div>
+                    </a>
+                </article>
 
-
-                <!-- derecha -->
-
-                <div class="Galerias-columna">
-
-                    <!-- 2: horizontal -->
-                    <article class="Galerias-tarjeta Galerias-cuadro--horizontal">
-                        <a href="#" class="Galerias-enlace">
-                            <img src="#" alt="Facultad de arquitectura" class="Galerias-img">
-                            <div class="Galerias-pie">
-                                <h2 class="Texto-complementario">facultad de arquitectura</h2>
-                                <span class="Texto-informativo">graduaciones</span>
-                            </div>
-                        </a>
-                    </article>
-
-
-                    <!-- 4: horizontal -->
-                    <article class="Galerias-tarjeta Galerias-cuadro--horizontal">
-                        <a href="#" class="Galerias-enlace">
-                            <img src="#" alt="Restaurante" class="Galerias-img">
-                            <div class="Galerias-pie">
-                                <h2 class="Texto-complementario">restaurante</h2>
-                                <span class="Texto-informativo">otros</span>
-                            </div>
-                        </a>
-                    </article>
-
-                    <!-- 6: vertical-->
-                    <article class="Galerias-tarjeta Galerias-cuadro--vertical">
-                        <a href="#" class="Galerias-enlace">
-                            <img src="#" alt="Retrato Andrea" class="Galerias-img">
-                            <div class="Galerias-pie">
-                                <h2 class="Texto-complementario">retrato Andrea</h2>
-                                <span class="Texto-informativo">retratos</span>
-                            </div>
-                        </a>
-                    </article>
-                </div>
+                <!-- 7: panorámica -->
+                <article class="Galerias-tarjeta Galerias-tarjeta--bodas Galerias-cuadro--panoramica">
+                    <a href="galeria.html" class="Galerias-enlace" title="Ver galería de boda Lesly y Diego">
+                        <img src="recursos/imagenes/boda-lesly.webp" alt="Fotografía novia anillo" class="Galerias-img"
+                            loading="lazy">
+                        <div class="Galerias-pie">
+                            <h3 class="Texto-complementario">boda lesly & diego</h3>
+                            <span class="Texto-informativo">bodas</span>
+                        </div>
+                    </a>
+                </article>
 
             </div>
-
-            <!-- 7: panoramica -->
-            <article class="Galerias-tarjeta Galerias-cuadro--panoramica">
-                <a href="#" class="Galerias-enlace">
-                    <img src="#" alt="Boda marcos & carla" class="Galerias-img">
-                    <div class="Galerias-pie">
-                        <h2 class="Texto-complementario">boda marcos & carla</h2>
-                        <span class="Texto-informativo">bodas</span>
-                    </div>
-                </a>
-            </article>
 
         </section>
 
     </main>
 
     <!-- Sección: pie de Página -->
-
     <footer class="PiePagina PiePagina--contacto">
 
         <div class="PiePagina-cuadro">
 
             <div class="PiePagina-fotografa">
                 <span class="PiePagina-nombre">Andrea Lisette</span>
-                <span class="Texto-complementario">— el arte de lo espontáneo y la memoria pausada</h4>
-                </span>
-
+                <span class="Texto-complementario">— el arte de lo espontáneo y la memoria pausada</span>
             </div>
 
-
             <nav class="Pagina-menu">
-                <a href="index.html" class="Redes">Inicio</a>
-                <a href="sobre-mi.html" class="Redes">sobre mí</a>
-                <a href="galerias.html" class="Redes">galerias</a>
-                <a href="cotizador.html" class="Redes">cotizador</a>
-                <a href="contacto.html" class="Redes">contacto</a>
+                <ul>
+                    <li><a href="index.html" class="Redes" title="Ir al inicio">Inicio</a></li>
+                    <li><a href="sobre-mi.html" class="Redes" title="Conocer más sobre Andrea Lisette">sobre mí</a></li>
+                    <li><a href="galerias.html" class="Redes" title="Explorar todas las galerías">galerías</a></li>
+                    <li><a href="cotizador.html" class="Redes" title="Ir al cotizador">cotizador</a></li>
+                    <li><a href="contacto.html" class="Redes" title="Ir a contacto">contacto</a></li>
+                </ul>
             </nav>
+
+        </div>
 
     </footer>
 
 </body>
-
-
 
 </html>

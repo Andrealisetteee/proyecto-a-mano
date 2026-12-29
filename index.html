@@ -1,10 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Andrea Lisette · Fotografía Documental</title>
+    <link rel="icon" href="recursos/iconos/favicon.png" type="image/png">
+
+
+    <!-- SEO básico (lo que muestra Google) -->
+    <meta name="description"
+        content="Fotografía documental de bodas, retratos, graduaciones y eventos en Madrid y Guatemala. Historias reales y espontáneas bajo luz natural.">
+
+    <!-- Open Graph (vista previa en WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:title" content="Andrea Lisette · Fotografía Documental">
+    <meta property="og:description"
+        content="Fotografía documental de bodas, retratos y eventos entre Madrid y Guatemala. Instantes eternos sin artificios.">
+    <meta property="og:image" content="recursos/imagenes/Andrea-inicio.webp">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Andrea Lisette · Fotografía Documental">
+    <meta name="twitter:description"
+        content="Fotografía documental de bodas, retratos y eventos entre Madrid y Guatemala. Instantes eternos sin artificios.">
+    <meta name="twitter:image" content="recursos/imagenes/Andrea-inicio.webp">
+
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,24 +34,23 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
+
 
 </head>
 
 <body>
 
- <!-- Encabezado  -->
+    <!-- Encabezado  -->
 
     <header class="Encabezado">
-
         <!-- logo -->
 
-        <h1 class="Texto-principal"> Andrea Lisette · Fotografía Documental
-            <img src="#" alt="" class="Encabezado-img">
-        </h1>
-
+        <h1 class="Texto-principal"> <em>Andrea Lisette</em> · Fotografía Documental </h1>
 
         <!-- boton para js -->
         <button class="Encabezado-btn" aria-label="Menú">☰</button>
+        <button class="Encabezado-btn-2" aria-label="Menú">cerrar</button>
 
 
         <!-- Sección encabezado -->
@@ -70,6 +90,9 @@
 
     </header>
 
+
+
+
     <main>
 
         <!-- Sección 1: Principal -->
@@ -82,12 +105,15 @@
                     <em>recordados</em>
                 </h3>
                 <h4 class="Texto-complementario">instantes eternos sin artificios </h4>
-                <a href="galerias.html" class="Boton"> Explorar Galerías </a>
+                <a href="galerias.html" class="Boton" title="Ver catálogo de galerías fotográficas"> Explorar Galerías
+                </a>
             </div>
 
             <div class="Principal-derecha">
-                <img src="recursos/imagenes/Andrea-inicio.jpg" alt="Fotógrafa Andrea Lisette" class="Principal-img">
+                <img src="recursos/imagenes/Andrea-inicio.webp" alt="Fotógrafa Andrea Lisette" class="Principal-img"
+                    loading="lazy">
             </div>
+
         </section>
 
         <!-- Sección 2: Sobre mí -->
@@ -96,10 +122,9 @@
 
             <div class="SobreMi-cuadro">
 
-
                 <div class="SobreMi-izquierda">
                     <h2 class="Texto-informativo">Filosofía editorial</h2>
-                    <h5 class="Subtitulo">Enfoque y Conexión</h5>
+                    <h3 class="Subtitulo">Enfoque y Conexión</h3>
                     <p class="Parrafo">Soy fotógrafa de eventos, retratos y marcas entre Guatemala y Madrid. Lo que más
                         me
                         apasiona de mi trabajo es la oportunidad de conectar con las personas y retratar historias de
@@ -109,11 +134,13 @@
                         perspectivas distintas de la luz y el ritmo, pero la esencia es la misma: entregar galerías
                         privadas
                         donde cada imagen refleje una emoción real y duradera. </p>
-                    <a href="sobre-mi.html" class="Boton"> Explorar sobre Andrea Lisette </a>
+                    <a href="sobre-mi.html" class="Boton" title="Ir a la página sobre Andrea Lisette"> Explorar sobre
+                        Andrea Lisette </a>
                 </div>
 
                 <div class="SobreMi-derecha">
-                    <img src="recursos/imagenes/boda-civil.jpg" alt="Fotografía boda civil" class="SobreMi-img">
+                    <img src="recursos/imagenes/boda-civil.webp" alt="Fotografía boda civil" class="SobreMi-img"
+                        loading="lazy">
                 </div>
 
 
@@ -126,7 +153,9 @@
 
         <section class="Galeria">
 
-            <h5 class="Subtitulo"></h5>
+            <!-- <h2 class="Subtitulo"></h2> -->
+            <!-- 
+            acá lo quite, porque sentí que era muy redundante 
 
             <nav class="Filtro-menu">
 
@@ -152,46 +181,52 @@
                         <a href="galerias.html" class="Filtro-link">retratos</a>
                     </li>
                 </ul>
-            </nav>
+            </nav> -->
 
 
             <div class="Galeria-grid">
                 <div class="GaleriaColumna">
                     <article class="Galeria-cuadro Galeria-cuadro--vertical">
-                        <img src="recursos/imagenes/Boda-Sonia-y-Alex.jpg" alt="Fotografía documental de boda" class="Galeria-img">
-                        <h6 class="Galeria-titulo"> serie 01 - bodas</h6>
+                        <img src="recursos/imagenes/Boda-Sonia-y-Alex.webp" alt="Fotografía documental de boda"
+                            class="Galeria-img" loading="lazy">
+                        <h3 class="Galeria-titulo"> serie 01 - bodas</h3>
                         <p class="Texto-pequeno">historias, complicidad y momentos reales</p>
                     </article>
 
                     <article class="Galeria-cuadro Galeria-cuadro--horizontal">
-                        <img src="recursos/imagenes/graduación-Belen.jpg" alt="Fotografía de graduacion" class="Galeria-img">
-                        <h6 class="Galeria-titulo"> serie 02 - graduaciones</h6>
+                        <img src="recursos/imagenes/graduacion-belen.webp" alt="Fotografía de graduacion"
+                            class="Galeria-img" loading="lazy">
+                        <h3 class="Galeria-titulo"> serie 02 - graduaciones</h3>
                         <p class="Texto-pequeno">celebraciones e hitos académicos</p>
                     </article>
                 </div>
 
                 <div class="GaleriaColumna GaleriaColumna--reverse">
                     <article class="Galeria-cuadro Galeria-cuadro--vertical">
-                        <img src="recursos/imagenes/branding-Mariana.jpg" alt="Retrato editorial" class="Galeria-img">
-                        <h6 class="Galeria-titulo"> serie 03 - retratos</h6>
+                        <img src="recursos/imagenes/branding-mariana.webp" alt="Retrato editorial" class="Galeria-img"
+                            loading="lazy">
+                        <h3 class="Galeria-titulo"> serie 03 - retratos</h3>
                         <p class="Texto-pequeno">sesiones editoriales y branding personal</p>
                     </article>
 
                     <article class="Galeria-cuadro Galeria-cuadro--horizontal">
-                        <img src="recursos/imagenes/evento-Babyshower.jpg" alt="Fotografía de evento familiar" class="Galeria-img">
-                        <h6 class="Galeria-titulo"> serie 04 - eventos</h6>
+                        <img src="recursos/imagenes/evento-babyshower.webp" alt="Fotografía de evento familiar"
+                            class="Galeria-img" loading="lazy">
+                        <h3 class="Galeria-titulo"> serie 04 - eventos</h3>
                         <p class="Texto-pequeno">reuniones familiares y espontaneidad</p>
                     </article>
 
-          
+
                 </div>
 
             </div>
 
             <div class="Boton-div">
-                <a href="galerias.html" class="Boton"> ver catálogo completo </a>
+                <a href="galerias.html" class="Boton" title="Ver todas las series fotográficas"> ver catálogo completo
+                </a>
             </div>
         </section>
+
     </main>
 
     <!-- sección: pie de página - Inicio -->
@@ -201,63 +236,78 @@
         <div class="PiePagina-cuadros">
 
             <!-- Izquierda -->
-
             <div class="PiePagina-izquierda">
                 <h2 class="Texto-informativo">contacto directo cupos limitados 2027</h2>
-                <h5 class="Subtitulo">hablemos de tu proyecto</h5>
+                <h3 class="Subtitulo">hablemos de tu proyecto</h3>
 
                 <!-- formulario -->
-
-                <form class="Formulario">
+                <form class="Formulario" action="#" method="POST">
 
                     <div class="Formulario-div">
-                        <label for="" class="Formulario-label">Nombre Completo</label>
-                        <input type="text" class="Formulario-input" placeholder="e.g Sofía de León">
+                        <label for="nombre-inicio" class="Texto-informativo">Nombre Completo</label>
+                        <!-- CORREGIDO: for conectado -->
+                        <input id="nombre-inicio" name="nombre" type="text" class="Formulario-input"
+                            placeholder="e.g Sofía de León" autocomplete="name">
+                        <!-- AÑADIDO: id, name y autocomplete -->
                     </div>
 
                     <div class="Formulario-div">
-                        <label for="" class="Formulario-label">Correo Electrónico</label>
-                        <input type="text" class="Formulario-input" placeholder="sofia@estudio.com">
+                        <label for="correo-inicio" class="Texto-informativo">Correo Electrónico</label>
+                        <input id="correo-inicio" name="correo" type="email" class="Formulario-input"
+                            placeholder="sofia@estudio.com" autocomplete="email">
+                        <!-- CORREGIDO: type="email" + id, name y autocomplete -->
                     </div>
 
                     <div class="Formulario-div">
-                        <label for="" class="Formulario-label">Mensaje o detalles del encargo</label>
-                        <input type="text" class="Formulario-input"
-                            placeholder="Describe la serie editorial, fechas estimadas o concepto espacil">
+                        <label for="mensaje-inicio" class="Texto-informativo">Mensaje o detalles del encargo</label>
+                        <textarea id="mensaje-inicio" name="mensaje" class="Formulario-input"
+                            placeholder="Describe la serie editorial, fechas estimadas o concepto"></textarea>
+                        <!-- CORREGIDO: cambiado input a textarea -->
                     </div>
 
                 </form>
 
-                <a href="galerias.html" class="Boton"> ver catálogo completo </a>
+                <a href="galerias.html" class="Boton" title="Ver catálogo completo de galerías"> ver catálogo completo
+                </a>
             </div>
 
             <!-- Derecha -->
-
             <div class="PiePagina-derecha">
-
                 <h2 class="Texto-informativo">canales/redes sociales</h2>
 
-                <h6 class="Galeria-titulo">Instagram</h6>
-                <span class="arroba">@andrealisette.photo</span>
-
-                <h6 class="Galeria-titulo">Behance</h6>
-                <span class="arroba">@andrealisette.photo</span>
-
-                <h6 class="Galeria-titulo">Tiktok</h6>
-                <span class="arroba">@andrealisette.photo</span>
-
+                <!-- Lista de redes sociales y portafolio externo -->
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/andrealisette.photo/" target="_blank" rel="noreferrer"
+                            title="Visitar perfil de Instagram de Andrea Lisette">
+                            <h3 class="Galeria-titulo">Instagram</h3>
+                            <span class="arroba">@andrealisette.photo</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.behance.net" target="_blank" rel="noreferrer"
+                            title="Ver portafolio en Behance de Andrea Lisette">
+                            <h3 class="Galeria-titulo">Behance</h3>
+                            <span class="arroba">@andrealisette.photo</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.tiktok.com/@andrealisette.photo" target="_blank" rel="noreferrer"
+                            title="Visitar perfil de TikTok de Andrea Lisette">
+                            <h3 class="Galeria-titulo">TikTok</h3>
+                            <span class="arroba">@andrealisette.photo</span>
+                        </a>
+                    </li>
+                </ul>
             </div>
         </div>
 
         <div class="PiePagina-final">
             <span class="PiePagina-nombre">Andrea Lisette · Madrid/Guatemala</span>
-            <span class="PiePagina-nombre">Todos los derechos reservador 2026</span>
+            <span class="PiePagina-nombre">Todos los derechos reservados 2026</span>
         </div>
 
     </footer>
-
-    <!-- fin :D -->
-
 
 </body>
 

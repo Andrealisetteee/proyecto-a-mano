@@ -1,10 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrea Lisette · Fotografía Documental</title>
+    <title>Cotizador — Andrea Lisette · Fotografía Documental</title>
+    <link rel="icon" href="recursos/iconos/favicon.png" type="image/png">
+
+    <!-- SEO básico (lo que muestra Google) -->
+    <meta name="description"
+        content="Cuéntame sobre tu evento y agenda una videollamada con Andrea Lisette. Propuestas personalizadas para bodas, sesiones editoriales y eventos en Madrid y Guatemala.">
+
+    <!-- Open Graph (vista previa en WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:title" content="Cotizador — Andrea Lisette · Fotografía Documental">
+    <meta property="og:description"
+        content="Completa los detalles de tu proyecto y agendemos una videollamada para crear una propuesta fotográfica a tu medida.">
+    <meta property="og:image" content="recursos/imagenes/Andrea-inicio.webp">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cotizador — Andrea Lisette · Fotografía Documental">
+    <meta name="twitter:description"
+        content="Completa los detalles de tu proyecto y agendemos una videollamada para crear una propuesta fotográfica a tu medida.">
+    <meta name="twitter:image" content="recursos/imagenes/Andrea-inicio.webp">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,24 +32,24 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
 
 </head>
 
 <body>
 
- <!-- Encabezado  -->
+
+    <!-- Encabezado  -->
 
     <header class="Encabezado">
-
         <!-- logo -->
 
-        <h1 class="Texto-principal"> Andrea Lisette · Fotografía Documental
-            <img src="#" alt="" class="Encabezado-img">
-        </h1>
+        <h1 class="Texto-principal"> <em>Andrea Lisette</em> · Fotografía Documental </h1>
 
 
         <!-- boton para js -->
         <button class="Encabezado-btn" aria-label="Menú">☰</button>
+        <button class="Encabezado-btn-2" aria-label="Menú">cerrar</button>
 
 
         <!-- Sección encabezado -->
@@ -70,58 +89,64 @@
 
     </header>
 
+    <main>
 
         <!-- Sección 1: Cotizador Inicio -->
-
         <section class="Cotizador-Inicio">
-            <span class="Texto-informativo">Consulta y presupuesto personalizado</span>
-            <h2 class="Principal-titulo">Cuéntame sobre tu evento</h2>
+            <h2 class="Principal-titulo"><em>Cuéntame</em> sobre tu evento</h2>
             <p class="Parrafo">Completa los detalles de tu proyecto y agendemos una videollamada para conocernos y crear
                 una propuesta a tu medida.</p>
         </section>
 
         <!-- Sección 2: Cotizador -->
-
-        <div class="Cotizador">
+        <section class="Cotizador"> <!-- de div a section para mejor semántica -->
 
             <div class="Cotizador-izquierda">
 
-                <form class="Formulario">
+                <form class="Formulario" action="videollamada.html" method="POST"> <!--  action y method -->
 
                     <!-- paso 1: Evento -->
-
                     <div class="Formulario-paso">
-                        <span class="Texto-informativo">paso 1 · tipo de evento</span>
+                        <div class="Formulario-titular">
+                            <span class="Texto-informativo">paso 1 · tipo de evento</span>
+                        </div>
 
                         <div class="Formulario-div">
-                            <label for="" class="Formulario-label">descripción</label>
-                            <input type="text" class="Formulario-input"
+                            <label for="tipo-evento" class="Texto-informativo">descripción</label>
+                            <input id="tipo-evento" name="tipo-evento" type="text" class="Formulario-input"
                                 placeholder="ej. Boda íntima, editorial de moda, sesión de pareja...">
+                            <!-- id y name -->
                         </div>
                     </div>
 
                     <!-- Paso 2: Detalles (3) -->
-
                     <div class="Formulario-paso">
-                        <span class="Texto-informativo">paso 2 · detalles del proyecto</span>
 
-                        <div class="Formulario-div">
-                            <label for="" class="Formulario-label">fecha estimada o época del año</label>
-                            <input type="text" class="Formulario-input" placeholder="ej. 16 de noviembre/otoño 2027">
+                        <div class="Formulario-titular">
+                            <span class="Texto-informativo">paso 2 · detalles del proyecto</span>
                         </div>
 
                         <div class="Formulario-div">
-                            <label for="" class="Formulario-label">ubicación o ciudad del evento</label>
-                            <input type="text" class="Formulario-input" placeholder="ej.Madrid, Finca en Toledo, etc.">
+                            <label for="fecha-evento" class="Texto-informativo">fecha estimada o época del año</label>
+                            <input id="fecha-evento" name="fecha-evento" type="text" class="Formulario-input"
+                                placeholder="ej. 16 de noviembre/otoño 2027">
                         </div>
 
                         <div class="Formulario-div">
-                            <label for="" class="Formulario-label">duración estimada o requerimientos especiales</label>
-                            <input type="text" class="Formulario-input"
-                                placeholder="Cuéntame sobre el tipo de celebración, número aproximado de invitados, estilo visual o dudas iniciales...">
+                            <label for="ubicacion-evento" class="Texto-informativo">ubicación o ciudad del
+                                evento</label>
+                            <input id="ubicacion-evento" name="ubicacion-evento" type="text" class="Formulario-input"
+                                placeholder="ej. Madrid, Finca en Toledo, etc.">
+                        </div>
+
+                        <div class="Formulario-div">
+                            <label for="requerimientos-evento" class="Texto-informativo">duración estimada o
+                                requerimientos
+                                especiales</label> <!-- CORREGIDO: for conectado -->
+                            <textarea id="requerimientos-evento" name="requerimientos" class="Formulario-input"
+                                placeholder="Cuéntame sobre el tipo de celebración, número aproximado de invitados, estilo visual o dudas iniciales..."></textarea>
                         </div>
                     </div>
-
 
                     <!-- Paso 3: Contacto -->
                     <div class="Formulario-contacto">
@@ -133,18 +158,21 @@
                         <div class="Formulario-paso Formulario-paso--contacto">
 
                             <div class="Formulario-div">
-                                <label for="" class="Formulario-label">nombre completo</label>
-                                <input type="text" class="Formulario-input" placeholder="tu nombre">
+                                <label for="nombre-cotizador" class="Texto-informativo">nombre completo</label>
+                                <input id="nombre-cotizador" name="nombre" type="text" class="Formulario-input"
+                                    placeholder="tu nombre" autocomplete="name">
                             </div>
 
                             <div class="Formulario-div">
-                                <label for="" class="Formulario-label">correo electrónico</label>
-                                <input type="text" class="Formulario-input" placeholder="hola@ejemplo.com">
+                                <label for="correo-cotizador" class="Texto-informativo">correo electrónico</label>
+                                <input id="correo-cotizador" name="correo" type="email" class="Formulario-input"
+                                    placeholder="hola@ejemplo.com" autocomplete="email">
                             </div>
 
                             <div class="Formulario-div">
-                                <label for="" class="Formulario-label">teléfono / whatsapp</label>
-                                <input type="text" class="Formulario-input" placeholder="+34 600 000 000">
+                                <label for="telefono-cotizador" class="Texto-informativo">teléfono / whatsapp</label>
+                                <input id="telefono-cotizador" name="telefono" type="tel" class="Formulario-input"
+                                    placeholder="+34 600 000 000" autocomplete="tel">
                             </div>
 
                         </div>
@@ -153,9 +181,7 @@
                 </form>
             </div>
 
-
             <!-- Cotizador derecha -->
-
             <div class="Cotizador-derecha">
                 <span class="Texto-informativo">Expediente Directo</span>
                 <h3 class="Subtitulo">siguiente paso</h3>
@@ -164,29 +190,26 @@
 
                 <div class="Cotizador-condiciones">
                     <span class="Texto-informativo">condiciones de inicio</span>
-                    <span class="Texto-negrita">Sin compromiso · Respuesta en menos de 24h · Propuesta
+                    <span class="Texto-complementario">Sin compromiso · Respuesta en menos de 24h · Propuesta
                         personalizada</span>
                 </div>
 
                 <div class="Boton-div">
-                    <a href="#" class="Boton"> Enviar y agendar videollamada</a>
+                    <a href="videollamada.html" class="Boton" title="Enviar formulario y agendar videollamada"> Enviar y
+                        agendar videollamada</a>
                 </div>
             </div>
 
-        </div>
+        </section>
 
-
-        <!-- Sección3: Preguntas Frecuentes  -->
-
-        <div class="PreguntasFrecuentes">
+        <!-- Sección 3: Preguntas Frecuentes -->
+        <section class="PreguntasFrecuentes"> <!-- de div a section -->
 
             <div class="PreguntasFrecuentes-cuadro">
 
                 <div class="PreguntasFrecuentes-encabezado">
-
                     <span class="Texto-informativo">faq & detalles</span>
                     <h3 class="Subtitulo">preguntas frecuentes</h3>
-
                 </div>
 
                 <div class="PreguntasFrecuentes-contenido">
@@ -197,12 +220,14 @@
                             <span class="Galeria-titulo"> 01. </span>
                         </div>
                         <div class="PreguntasFrecuentes-derecha">
-                            <span class="Galeria-titulo">¿cómo funciona la primera videollamada y la propuesta
-                                personalizada?</span>
-                            <p class="Texto-pequeno">En una sesión de 20 minutos revisamos las características del
-                                evento, vuestras expectativas estéticas y tiempos clave. Con esa conversación
-                                elaboro un documento a medida con cronograma recomendado y propuesta editorial
-                                detallada sin compromiso.</p>
+                            <h4 class="Galeria-titulo">¿cómo funciona la primera videollamada y la propuesta
+                                personalizada?</h4>
+                            <div class="Parrafo-desplegable">
+                                <p class="Texto-pequeno">En una sesión de 20 minutos revisamos las características del
+                                    evento, vuestras expectativas estéticas y tiempos clave. Con esa conversación
+                                    elaboro un documento a medida con cronograma recomendado y propuesta editorial
+                                    detallada sin compromiso.</p>
+                            </div>
                         </div>
                     </article>
 
@@ -212,8 +237,14 @@
                             <span class="Galeria-titulo"> 02.</span>
                         </div>
                         <div class="PreguntasFrecuentes-derecha">
-                            <span class="Galeria-titulo">¿con cuánta anticipación debo reservar la fecha de mi evento?
-                            </span>
+                            <h4 class="Galeria-titulo">¿con cuánta anticipación debo reservar la fecha de mi
+                                evento?</h4>
+                            <div class="Parrafo-desplegable">
+                                <p class="Texto-pequeno">En una sesión de 20 minutos revisamos las características del
+                                    evento, vuestras expectativas estéticas y tiempos clave. Con esa conversación
+                                    elaboro un documento a medida con cronograma recomendado y propuesta editorial
+                                    detallada sin compromiso.</p>
+                            </div>
                         </div>
                     </article>
 
@@ -222,37 +253,45 @@
                         <div class="PreguntasFrecuentes-izquierda">
                             <span class="Galeria-titulo"> 03. </span>
                         </div>
+
                         <div class="PreguntasFrecuentes-derecha">
-                            <h2 class="Galeria-titulo">¿qué incluye el acompañamiento previo y la cobertura fotográfica?
-                            </h2>
+                            <h4 class="Galeria-titulo">¿qué incluye el acompañamiento previo y la cobertura
+                                fotográfica?</h4>
+                            <div class="Parrafo-desplegable">
+                                <p class="Texto-pequeno">En una sesión de 20 minutos revisamos las características del
+                                    evento, vuestras expectativas estéticas y tiempos clave. Con esa conversación
+                                    elaboro un documento a medida con cronograma recomendado y propuesta editorial
+                                    detallada sin compromiso.</p>
+                            </div>
                         </div>
                     </article>
 
                 </div>
             </div>
 
-        </div>
+        </section>
 
     </main>
 
-
     <!-- Sección: pie de Página - Cotizador -->
-
     <footer class="PiePagina">
 
         <div class="PiePagina-final">
 
-            <div class="PiePagina-redes">
-                <a href="#" class="Redes">Instagram</a>
-                <a href="#" class="Redes">Tik Tok</a>
-                <a href="#" class="Redes">Facebook</a>
-            </div>
+            <!-- Lista de enlaces a redes sociales en el pie de página -->
+            <ul class="PiePagina-redes">
+                <li><a href="https://www.instagram.com/andrealisette.photo/" class="Redes" target="_blank"
+                        rel="noreferrer" title="Visitar perfil de Instagram">Instagram</a></li>
+                <li><a href="https://www.tiktok.com/@andrealisette.photo" class="Redes" target="_blank" rel="noreferrer"
+                        title="Visitar perfil de TikTok">TikTok</a></li>
+                <li><a href="https://www.facebook.com" class="Redes" target="_blank"
+                        rel="noreferrer" title="Visitar perfil de Facebook">Facebook</a></li>
+            </ul>
             <span class="PiePagina-nombre">Andrea Lisette</span>
 
         </div>
 
     </footer>
-
 
 </body>
 

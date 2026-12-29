@@ -1,10 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Andrea Lisette · Fotografía Documental</title>
+    <title>Agendar Videollamada — Andrea Lisette · Fotografía Documental</title>
+    <link rel="icon" href="recursos/iconos/favicon.png" type="image/png">
+
+    <!-- SEO básico (lo que muestra Google) -->
+    <meta name="description"
+        content="Elige el día y la hora para nuestra videollamada de 20 minutos. Conversemos sobre tu boda, evento o sesión fotográfica con Andrea Lisette sin compromiso.">
+
+    <!-- Open Graph (vista previa en WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:title" content="Agendar Videollamada — Andrea Lisette · Fotografía Documental">
+    <meta property="og:description"
+        content="Selecciona el día y horario que mejor te acomoden para revisar tu concepto visual en una charla breve por Google Meet o Zoom.">
+    <meta property="og:image" content="recursos/imagenes/Andrea-inicio.webp">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Agendar Videollamada — Andrea Lisette · Fotografía Documental">
+    <meta name="twitter:description"
+        content="Selecciona el día y horario que mejor te acomoden para revisar tu concepto visual en una charla breve por Google Meet o Zoom.">
+    <meta name="twitter:image" content="recursos/imagenes/Andrea-inicio.webp">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,22 +32,23 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
 
 <body>
 
- <!-- Encabezado  -->
+
+
+    <!-- Encabezado  -->
 
     <header class="Encabezado">
-
         <!-- logo -->
 
-        <h1 class="Texto-principal"> Andrea Lisette · Fotografía Documental
-            <img src="#" alt="" class="Encabezado-img">
-        </h1>
+        <h1 class="Texto-principal"> <em>Andrea Lisette</em> · Fotografía Documental </h1>
 
 
         <!-- boton para js -->
         <button class="Encabezado-btn" aria-label="Menú">☰</button>
+        <button class="Encabezado-btn-2" aria-label="Menú">cerrar</button>
 
 
         <!-- Sección encabezado -->
@@ -72,26 +92,21 @@
     <main>
 
         <!-- Sección 1: Video Llamada -->
-
         <section class="VideoLlamada-cabecera">
-            <span class="Texto-informativo">agenda reunión</span>
-            <h2 class="Principal-titulo">elige el momento para nuestra videollamada</h2>
+            <h2 class="Principal-titulo">elige el momento para nuestra <em>videollamada</em></h2>
             <p class="Parrafo">selecciona el día y la hora que mejor te acomoden. será una charla breve de 15 a 20
                 minutos para conocernos, revisar tu concepto visual y alinear expectativas sin compromiso.</p>
         </section>
 
-
         <!-- Sección 2: Video Llamada contenido -->
-
         <section class="VideoLlamada-contenido">
 
-            <!-- Izquierda (Calendario)-->
-
+            <!-- Izquierda (Calendario) -->
             <div class="VideoLlamada-izquierda">
-                <h3 class="Galeria-titulo">noviembre2026</h3>
+                <h3 class="Galeria-titulo">noviembre 2026</h3>
             </div>
 
-            <!-- Derecha (Selector de horarios y resumen)-->
+            <!-- Derecha (Selector de horarios y resumen) -->
             <div class="VideoLlamada-derecha">
 
                 <!-- Día y horarios -->
@@ -100,7 +115,7 @@
                     <div class="VideoLlamada-encabezado">
                         <div class="VideoLlamada-fecha">
                             <span class="Texto-informativo">día seleccionado</span>
-                            <span class="Subtitulo">jueves,12 de noviembre</span>
+                            <span class="Galeria-titulo">jueves, 12 de noviembre</span>
                         </div>
 
                         <div class="VideoLlamada-modalidad">
@@ -110,34 +125,40 @@
                     </div>
 
                     <div class="VideoLlamada-horarios">
+
                         <div class="VideoLlamada-hora">
-                            <span class="Texto-negrita">10:00 - 10:20</span>
-                            <span class="Texto-negrita">mañana</span>
+                            <span class="Texto-pequeno">10:00 - 10:20</span>
+                            <span class="Texto-pequeno">mañana</span>
                         </div>
+
                         <div class="VideoLlamada-hora">
-                            <span class="Texto-negrita">11:30 - 11:50</span>
-                            <span class="Texto-negrita">mañana</span>
+                            <span class="Texto-pequeno">11:30 - 11:50</span>
+                            <span class="Texto-pequeno">mañana</span>
                         </div>
-                        <div class="VideoLlamada-hora VideoLlamada-hora--seleccionado">
-                            <span class="Texto-negrita">12:00 - 12:20</span>
-                            <span class="Texto-negrita">seleccionado</span>
-                        </div>
+
                         <div class="VideoLlamada-hora">
-                            <span class="Texto-negrita">16:00 - 16:20</span>
-                            <span class="Texto-negrita">tarde</span>
+                            <span class="Texto-pequeno">12:00 - 12:20</span>
+                            <span class="Texto-pequeno">seleccionado</span>
                         </div>
+
                         <div class="VideoLlamada-hora">
-                            <span class="Texto-negrita">17:30 - 17:50</span>
-                            <span class="Texto-negrita">tarde</span>
+                            <span class="Texto-pequeno">16:00 - 16:20</span>
+                            <span class="Texto-pequeno">tarde</span>
                         </div>
+
                         <div class="VideoLlamada-hora">
-                            <span class="Texto-negrita">18:30 - 18:50</span>
-                            <span class="Texto-negrita">tarde</span>
+                            <span class="Texto-pequeno">17:30 - 17:50</span>
+                            <span class="Texto-pequeno">tarde</span>
+                        </div>
+
+                        <div class="VideoLlamada-hora">
+                            <span class="Texto-pequeno">18:30 - 18:50</span>
+                            <span class="Texto-pequeno">tarde</span>
                         </div>
                     </div>
 
-                    <p class="Texto-pequeno">los horarios se muestran en tu hora local. sincronización en tiempo
-                        real. </p>
+                    <p class="Texto-pequeno">los horarios se muestran en tu hora local. sincronización en tiempo real.
+                    </p>
                 </div>
 
                 <!-- Resumen -->
@@ -146,7 +167,7 @@
                         <span class="Texto-informativo">resumen de la cita</span>
 
                         <div class="VideoLlamada-resumenFila">
-                            <span class="Subtitulo">jueves, 12 de noviembre de 2026 · 12:00 (gmt+1)</span>
+                            <span class="Galeria-titulo">jueves, 12 de noviembre de 2026 · 12:00 (gmt+1)</span>
                             <span class="VideoLlamada-etiqueta">meet link</span>
                         </div>
 
@@ -157,10 +178,12 @@
 
                     <div class="VideoLlamada-resumenBotones">
 
-                        <a href="#" class="VideoLlamada-enlace"> modificar datos de consulta </a>
+                        <a href="cotizador.html" class="Contacto-copiar"
+                            title="Volver al cotizador para modificar datos"> modificar datos de consulta </a>
 
                         <div class="Boton-div">
-                            <a href="#" class="Boton"> confirmar cita y finalizar</a>
+                            <a href="#" class="Boton" title="Confirmar cita y finalizar la reserva"> confirmar cita y
+                                finalizar</a>
                         </div>
 
                     </div>
@@ -171,7 +194,6 @@
         </section>
 
         <!-- Sección: Garantias -->
-
         <section class="Garantias">
 
             <article class="Garantias-cuadro">

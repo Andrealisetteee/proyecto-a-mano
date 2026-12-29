@@ -1,29 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Blog — Andrea Lisette · Fotografía Documental</title>
+    <link rel="icon" href="recursos/iconos/favicon.png" type="image/png">
+
+    <!-- SEO básico (lo que muestra Google) -->
+    <meta name="description" content="Pensamientos, ensayos y fragmentos visuales de Andrea Lisette">
+
+    <!-- Open Graph (vista previa en WhatsApp, Facebook, LinkedIn) -->
+    <meta property="og:title" content="Blog — Andrea Lisette · Fotografía Documental">
+    <meta property="og:description"
+        content="Ensayos, reflexiones sobre la luz y diario visual de una fotógrafa documental entre Guatemala y Madrid.">
+    <meta property="og:image" content="recursos/imagenes/graduacion-ruth.webp">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Blog — Andrea Lisette · Fotografía Documental">
+    <meta name="twitter:description"
+        content="Ensayos, reflexiones sobre la luz y diario visual de una fotógrafa documental entre Guatemala y Madrid.">
+    <meta name="twitter:image" content="recursos/imagenes/graduacion-ruth.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/index.js"></script>
+
 </head>
 
 
 <body>
 
- <!-- Encabezado  -->
+
+    <!-- Encabezado  -->
 
     <header class="Encabezado">
-
         <!-- logo -->
 
-        <h1 class="Texto-principal"> Andrea Lisette · Fotografía Documental
-            <img src="#" alt="" class="Encabezado-img">
-        </h1>
+        <h1 class="Texto-principal"> <em>Andrea Lisette</em> · Fotografía Documental </h1>
 
 
         <!-- boton para js -->
         <button class="Encabezado-btn" aria-label="Menú">☰</button>
+        <button class="Encabezado-btn-2" aria-label="Menú">cerrar</button>
 
 
         <!-- Sección encabezado -->
@@ -63,25 +88,21 @@
 
     </header>
 
+
+
+
     <main>
 
         <!-- Sección 1: Destacado -->
-
         <section class="Blog">
 
-            <div class="Blog-mes">
-                <span class="Texto-informativo">destacado</span>
-                <span class="Texto-informativo">octubre 2026</span>
-            </div>
-
             <div class="Blog-titular">
-                <h2 class="Principal-titulo">pensamientos, ensayos y fragmentos</h2>
+                <h2 class="Principal-titulo"> <em>pensamientos</em>, ensayos y fragmentos</h2>
             </div>
 
             <div class="Blog-contenido">
 
                 <div class="Blog-izquierda">
-
                     <h3 class="Subtitulo">el ritual de mirar sin prisa</h3>
                     <p class="Parrafo">
                         Soy fotógrafa de eventos, retratos y marcas entre Guatemala y Madrid. Lo que más me apasiona de
@@ -92,13 +113,13 @@
                         privadas donde
                         cada imagen refleje una emoción real y duradera.
                     </p>
-                    <a href="#" class="blog-enlace">leer articulo completo</a>
-
+                    <a href="#" class="Boton" title="Leer el artículo destacado completo">leer articulo completo</a>
                 </div>
-                
+
                 <div class="Blog-derecha">
                     <div class="Blog-foto">
-                        <img src="#" alt="Fotógrafa Andrea Lisette" class="Blog-img">
+                        <img src="recursos/imagenes/graduacion-ruth.webp" alt="Fotógrafa Andrea Lisette"
+                            class="Blog-img" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -106,36 +127,10 @@
         </section>
 
         <!-- Sección 2: Contenido -->
-
         <div class="Blog-temas">
 
-            <nav class="Blog-menu">
-
-                <ul class="Blog-ul">
-
-                    <li class="Blog-li">
-                        <a href="#" class="Blog-link">todos</a>
-                    </li>
-
-                    <li class="Blog-li">
-                        <a href="#" class="Blog-link">diario visual</a>
-                    </li>
-
-                    <li class="Blog-li">
-                        <a href="#" class="Blog-link">reflexiones</a>
-                    </li>
-
-                    <li class="Blog-li">
-                        <a href="#" class="Blog-link">narrativa</a>
-                    </li>
-
-                    <li class="Blog-li">
-                        <a href="#" class="Blog-link">técnica y proceso</a>
-                    </li>
-                </ul>
-            </nav>
-
             <section class="BlogEscritos">
+                <h2 class="Texto-complementario">artículos</h2>
 
                 <article class="Blog-articulo">
                     <div class="Blog-numero">
@@ -144,78 +139,70 @@
 
                     <div class="Blog-contenido">
                         <div class="Blog-tema">
-                            <span class="Texto-informativo">diario visual</span>
+                            <span class="Texto-informativo">detrás de cámara</span>
                         </div>
 
                         <span class="Texto-informativo">septiembre 2026 - 04 min</span>
 
-                        <h3 class="Galeria-titulo">sobre el color de la tarde en madrid</h3>
-                        <p class="Parrafo">Un recorrido por las modulaciones de gris y ocre que invaden la capital
-                            cuando el sol decae entre las fachadas de yeso y el viento de la sierra aplaca la
-                            luminosidad.</p>
-                        <a href="#" class="Blog-enlace">leer</a>
-
+                        <h3 class="Galeria-titulo">cómo fotografiar sin que la gente se sienta incómoda</h3>
+                        <p class="Parrafo">Trucos prácticos que uso en bodas y sesiones para romper el hielo rápido,
+                            olvidarnos de las poses forzadas y sacar gestos reales sin interrumpir el momento.</p>
+                        <button type="button" class="Boton" title="Leer artículo">leer</button>
                     </div>
 
                     <div class="Blog-foto">
-                        <img src="#" alt="Fotógrafa Andrea Lisette" class="Blog-img">
+                        <img src="recursos/imagenes/blog/blog-1.webp" alt="Sesión fotográfica natural y espontánea"
+                            class="Blog-img" loading="lazy">
                     </div>
-
                 </article>
 
                 <article class="Blog-articulo">
-
                     <div class="Blog-numero">
                         <span class="Galeria-titulo"> 02</span>
                     </div>
 
                     <div class="Blog-contenido">
-
                         <div class="Blog-tema">
-                            <span class="Texto-informativo">reflexiones</span>
+                            <span class="Texto-informativo">edición y color</span>
                         </div>
 
                         <span class="Texto-informativo">agosto 2026 - 02 min</span>
 
-                        <h3 class="Galeria-titulo">la cámara como herramienta contra la timidez</h3>
-                        <p class="Parrafo">Cómo el telémetro y el visor actúan no como barrera de distanciamiento, sino
-                            como salvoconducto honesto hacia la intimidad de personas extrañas y entornos domésticos.
-                        </p>
-                        <a href="#" class="Blog-enlace">leer</a>
-
+                        <h3 class="Galeria-titulo">mi flujo de edición: cómo mantengo tonos naturales</h3>
+                        <p class="Parrafo">De la tarjeta SD a la galería final. Qué ajustes toco primero en Lightroom,
+                            cómo evito los filtros exagerados y por qué prefiero respetar el color real de la luz.</p>
+                        <button type="button" class="Boton" title="Leer artículo">leer</button>
                     </div>
 
                     <div class="Blog-foto">
-                        <img src="#" alt="Fotógrafa Andrea Lisette" class="Blog-img">
-                    </div>
+                        <img src="recursos/imagenes/blog/blog-2.webp" alt="Proceso de edición fotográfica en ordenador"
+                            class="Blog-img" loading="lazy">
 
+                    </div>
                 </article>
 
                 <article class="Blog-articulo">
-
                     <div class="Blog-numero">
                         <span class="Galeria-titulo"> 03</span>
                     </div>
 
                     <div class="Blog-contenido">
-
                         <div class="Blog-tema">
-                            <span class="Texto-informativo">Narrativa</span>
+                            <span class="Texto-informativo">equipo</span>
                         </div>
 
                         <span class="Texto-informativo">junio 2026 - 10 min</span>
 
-                        <h3 class="Galeria-titulo">de guatemala a europa: la luz y el desplazamiento</h3>
-                        <p class="Parrafo">Contrastar la vibrante densidad lumínica tropical con las líneas geométricas,
-                            planas y sobrias del invierno europeo; una lección de reinvención tonal y paciencia.</p>
-                        <a href="#" class="Blog-enlace">leer</a>
-
+                        <h3 class="Galeria-titulo">lo que llevo en la mochila para un día completo</h3>
+                        <p class="Parrafo">Mi lista sin rodeos de cámaras, lentes favoritos y accesorios que sí uso en
+                            eventos largos para trabajar ligero y no perder ninguna foto importante.</p>
+                        <button type="button" class="Boton" title="Leer artículo">leer</button>
                     </div>
 
                     <div class="Blog-foto">
-                        <img src="#" alt="Fotógrafa Andrea Lisette" class="Blog-img">
+                        <img src="recursos/imagenes/blog/blog-3.webp"
+                            alt="Mochila con cámara, lentes y equipo fotográfico" class="Blog-img" loading="lazy">
                     </div>
-
                 </article>
 
             </section>
@@ -223,7 +210,6 @@
         </div>
 
         <!-- Sección 3: Contacto -->
-
         <section class="BlogContacto">
 
             <div class="BlogContacto-cuadro">
@@ -243,16 +229,27 @@
 
                     <div class="BlogContacto-columna">
                         <span class="Texto-informativo">correo electrónico</span>
-                        <a class="Galeria-titulo">andrealisetteee2@gmail.com</a>
+                        <a href="mailto:andrealisetteee2@gmail.com" class="Texto-complementario"
+                            title="Enviar correo a Andrea Lisette">andrealisetteee2@gmail.com</a>
                     </div>
 
+                    <!-- Columna de redes sociales: enlaces externos en lista accesible -->
                     <div class="BlogContacto-columna">
                         <span class="Texto-informativo">redes sociales</span>
-                        <div class="BlogContacto-redes">
-                            <a href="#" class="Redes">Instagram</a>
-                            <a href="#" class="Redes">Tik Tok</a>
-                            <a href="#" class="Redes">Facebook</a>
-                        </div>
+                        <ul class="BlogContacto-redes">
+                            <li>
+                                <a href="https://www.instagram.com/andrealisette.photo/" class="Texto-complementario"
+                                    target="_blank" rel="noreferrer" title="Visitar perfil de Instagram">Instagram</a>
+                            </li>
+                            <li>
+                                <a href="https://www.tiktok.com/@andrealisette.photo" class="Texto-complementario" target="_blank"
+                                    rel="noreferrer" title="Visitar perfil de TikTok">TikTok</a>
+                            </li>
+                            <li>
+                                <a href="https://www.facebook.com" class="Texto-complementario"
+                                    target="_blank" rel="noreferrer" title="Visitar perfil de Facebook">Facebook</a>
+                            </li>
+                        </ul>
                     </div>
 
                 </div>
@@ -261,14 +258,11 @@
     </main>
 
     <!-- Sección 4 : footer -->
-
-    <footer>
-        <footer class="PiePagina">
-            <div class="PiePagina-final">
-                <span class="PiePagina-nombre">ANDREA © 2026 · FOTOGRAFÍA DOCUMENTAL · MADRID & INTERNACIONAL</span>
-            </div>
-        </footer>
-
+    <footer class="PiePagina">
+        <div class="PiePagina-final">
+            <span class="PiePagina-nombre">ANDREA © 2026 · FOTOGRAFÍA DOCUMENTAL · MADRID & INTERNACIONAL</span>
+        </div>
+    </footer>
 
 </body>
 

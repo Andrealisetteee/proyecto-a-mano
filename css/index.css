@@ -763,6 +763,7 @@ body {
             height: auto;
             border-radius: 2rem;
 
+            /* Optimiza la animación de scroll en la GPU para evitar tirones en móvil (igual que en Galerías) */
             will-change: transform;
             animation: subirDesdeAbajo both;
             animation-timeline: view();
@@ -992,7 +993,7 @@ body {
                 height: auto;
                 display: block;
                 object-fit: cover;
-                
+
                 will-change: transform;
                 animation: subirDesdeAbajo both;
                 animation-timeline: view();
